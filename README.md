@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sahar 👋
 
-<!--
-**SaharDlvz/SaharDlvz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering graduate from Istanbul Rumeli University.
 
-Here are some ideas to get you started:
+I'm interested in **Artificial Intelligence, Machine Learning, Deep Learning, and Data Mining**. I have academic and internship experience working on machine learning projects, particularly in **Convolutional Neural Networks (CNNs)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 Areas of Interest
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Data Mining
+
+### 🎯 Current Focus
+Building my technical portfolio, strengthening my machine learning skills, and preparing for graduate studies in Artificial Intelligence and related fields.
+
+---
+
+*Always learning and exploring new ideas in AI.*
